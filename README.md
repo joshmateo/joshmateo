@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-ink.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-paper.svg">
-  <img alt="Josh Mateo — Product Design Leader at Netflix" src="assets/header-ink.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-ink.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-paper.svg">
+  <img alt="Josh Mateo — Product Design Leader at Netflix" src="assets/banner-ink.svg" width="100%">
 </picture>
 
 <p align="left">
