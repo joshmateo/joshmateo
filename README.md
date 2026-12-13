@@ -1,10 +1,8 @@
-<a href="https://joshmateo.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-ink.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-paper.svg">
-    <img alt="Josh Mateo — Product Design Leader at Netflix" src="assets/header-ink.svg" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-ink.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-paper.svg">
+  <img alt="Josh Mateo — Product Design Leader at Netflix" src="assets/header-ink.svg" width="100%">
+</picture>
 
 <p align="left">
   <a href="https://joshmateo.com">joshmateo.com</a> &nbsp;//&nbsp;
@@ -16,7 +14,7 @@
 
 ---
 
-### `01 / ABOUT`
+### 01 / About
 
 Hey, I'm Josh. I lead **Design Intelligence at Netflix**, where my team turns product decisions into the shared architecture, standards, and evidence that power the consumer experience across TV, mobile, and web.
 
@@ -24,19 +22,19 @@ Having built both **Spotify’s Encore** and **Netflix’s Hawkins** from the gr
 
 ---
 
-### `02 / SELECTED WORK`
+### 02 / Selected Work
 
 | Project | Scope | Years |
 |---|---|---|
-| **Netflix · Hawkins** | Design intelligence & unified multi-platform system *(NDA)* | `2019 — Present` |
-| **[Spotify · Central Design](https://joshmateo.com/spotify)** | Brand · Web Funnel · Encore Catalyst | `2016 — 2019` |
-| **[Square · Online Store](https://joshmateo.com/square)** | Merchant eCommerce · Template System | `2015 — 2016` |
-| **[Amplify · Market](https://joshmateo.com/amplify)** | Learning Platform · Content Delivery System | `2013 — 2015` |
-| **[joshmateo.com](https://github.com/joshmateo/portfolio)** | Open-source portfolio, two-tier token system & zero-dep compiler | `2026` |
+| **Netflix · Hawkins** | Design intelligence & unified multi-platform system *(NDA)* | 2019 — Present |
+| **[Spotify · Central Design](https://joshmateo.com/spotify)** | Brand · Web Funnel · Encore Catalyst | 2016 — 2019 |
+| **[Square · Online Store](https://joshmateo.com/square)** | Merchant eCommerce · Template System | 2015 — 2016 |
+| **[Amplify · Market](https://joshmateo.com/amplify)** | Learning Platform · Content Delivery System | 2013 — 2015 |
+| **[joshmateo.com](https://github.com/joshmateo/portfolio)** | Open-source portfolio, two-tier token system & zero-dep compiler | 2026 |
 
 ---
 
-### `03 / WRITING & SPEAKING`
+### 03 / Writing & Speaking
 
 - **Breaking the Monotony of Maintenance** — *DSW Day · Keynote · 2023*
 - **[Blending Brand and Product](https://www.designsystemsforfigma.com/blog/blending-brand-and-product)** — *Essay · 2021*
@@ -45,4 +43,4 @@ Having built both **Spotify’s Encore** and **Netflix’s Hawkins** from the gr
 
 ---
 
-<sub>`JOSH MATEO` &nbsp;·&nbsp; Product Design Leader &nbsp;·&nbsp; Seattle, WA &nbsp;·&nbsp; <a href="https://joshmateo.com/llms.txt">llms.txt</a></sub>
+<sub>Josh Mateo &nbsp;·&nbsp; Product Design Leader &nbsp;·&nbsp; Seattle, WA &nbsp;·&nbsp; <a href="https://joshmateo.com/llms.txt">llms.txt</a></sub>
