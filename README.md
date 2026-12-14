@@ -25,9 +25,9 @@ Having built both **Spotify’s Encore** and **Netflix’s Hawkins** from the gr
 | Project | Scope | Years |
 |---|---|---|
 | **Netflix · Hawkins** | Design intelligence & unified multi-platform system *(NDA)* | 2019 — Present |
-| **[Spotify · Central Design](https://joshmateo.com/spotify)** | Brand · Web Funnel · Encore Catalyst | 2016 — 2019 |
-| **[Square · Online Store](https://joshmateo.com/square)** | Merchant eCommerce · Template System | 2015 — 2016 |
-| **[Amplify · Market](https://joshmateo.com/amplify)** | Learning Platform · Content Delivery System | 2013 — 2015 |
+| **[Spotify · Central Design](https://joshmateo.com/work/spotify)** | Brand · Web Funnel · Encore Catalyst | 2016 — 2019 |
+| **[Square · Online Store](https://joshmateo.com/work/square)** | Merchant eCommerce · Template System | 2015 — 2016 |
+| **[Amplify · Market](https://joshmateo.com/work/amplify)** | Learning Platform · Content Delivery System | 2013 — 2015 |
 | **[joshmateo.com](https://github.com/joshmateo/portfolio)** | Open-source portfolio, two-tier token system & zero-dep compiler | 2026 |
 
 ---
