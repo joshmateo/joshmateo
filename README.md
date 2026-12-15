@@ -1,44 +1,15 @@
-# Improve quality at scale through *craft* and *intelligence*.
+# **Josh Mateo** — Product Design Leader at Netflix
 
-**Josh Mateo** — Product Design Leader at Netflix &nbsp;·&nbsp; Systems Built: Hawkins (Netflix), Encore (Spotify) &nbsp;·&nbsp; **[joshmateo.com ↗](https://joshmateo.com)**
-
-<p align="left">
-  <a href="https://joshmateo.com">joshmateo.com</a> &nbsp;//&nbsp;
-  <a href="https://joshmateo.com/about">about</a> &nbsp;//&nbsp;
-  <a href="https://www.linkedin.com/in/joshmateo/">linkedin</a> &nbsp;//&nbsp;
-  <a href="https://www.threads.net/@joshmateo">threads</a> &nbsp;//&nbsp;
-  <a href="https://joshmateo.com/media/JoshMateo-Resume.pdf">resume</a>
-</p>
+Systems Built: Hawkins (Netflix), Encore (Spotify) &nbsp;·&nbsp; **[joshmateo.com ↗](https://joshmateo.com)**
 
 ---
 
-### 01 / About
+### 01.Overview
 
-Hey, I'm Josh. I lead **Design Intelligence at Netflix**, where my team turns product decisions into the shared architecture, standards, and evidence that power the consumer experience across TV, mobile, and web.
+Hey, I'm Josh—a **Product Design Leader** leading **Design Intelligence at Netflix**, where my team turns product decisions into the shared architecture, standards, and evidence that power the consumer experience across TV, mobile, and web.
 
-Having built both **Spotify’s Encore** and **Netflix’s Hawkins** from the ground up, I’ve seen firsthand that systems only scale when the teams using them help shape them. That conviction anchors how I lead: bringing **trust**, **transparency**, and **curiosity** to establish clear foundations while staying close enough to the craft to evolve the rules together.
-
----
-
-### 02 / Selected Work
-
-| Project | Scope | Years |
-|---|---|---|
-| **Netflix · Hawkins** | Design intelligence & unified multi-platform system *(NDA)* | 2019 — Present |
-| **[Spotify · Central Design](https://joshmateo.com/work/spotify)** | Brand · Web Funnel · Encore Catalyst | 2016 — 2019 |
-| **[Square · Online Store](https://joshmateo.com/work/square)** | Merchant eCommerce · Template System | 2015 — 2016 |
-| **[Amplify · Market](https://joshmateo.com/work/amplify)** | Learning Platform · Content Delivery System | 2013 — 2015 |
-| **[joshmateo.com](https://github.com/joshmateo/portfolio)** | Open-source portfolio, two-tier token system & zero-dep compiler | 2026 |
+This repository is the source for **[joshmateo.com](https://joshmateo.com)**, engineered like a lightweight design system with zero runtime dependencies, strict CSS cascade layers, automated WCAG 2.2 AA contrast validation, and AI-readable indexes.
 
 ---
 
-### 03 / Writing & Speaking
-
-- **Breaking the Monotony of Maintenance** — *DSW Day · Keynote · 2023*
-- **[Blending Brand and Product](https://www.designsystemsforfigma.com/blog/blending-brand-and-product)** — *Essay · 2021*
-- **[The Paradox of Design Systems](https://spotify.design/article/the-paradox-of-design-systems)** — *Spotify Design · 2018*
-- **[A Design System Isn't One-Size-Fits-All](https://spotify.design/article/a-design-system-isnt-one-size-fits-all)** — *Spotify Design · 2018*
-
----
-
-<sub>Josh Mateo &nbsp;·&nbsp; Product Design Leader &nbsp;·&nbsp; Seattle, WA &nbsp;·&nbsp; <a href="https://joshmateo.com/llms.txt">llms.txt</a></sub>
+<sub>Josh Mateo &nbsp;·&nbsp; Seattle, WA &nbsp;·&nbsp; <a href="https://joshmateo.com">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/joshmateo/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.threads.net/@joshmateo">Threads</a></sub>
