@@ -9,7 +9,6 @@
 <p align="right">
   <a href="https://joshmateo.com"><kbd>joshmateo.com ↗</kbd></a>&nbsp;
   <a href="https://joshmateo.com/about.html"><kbd>About ↗</kbd></a>&nbsp;
-  <a href="https://joshmateo.com/system.html"><kbd>System Spec ↗</kbd></a>&nbsp;
   <a href="https://www.linkedin.com/in/joshmateo/"><kbd>LinkedIn ↗</kbd></a>&nbsp;
   <a href="https://www.threads.net/@joshmateo"><kbd>Threads ↗</kbd></a>
 </p>
@@ -18,9 +17,9 @@
 
 <sub><samp>01 / FOCUS</samp></sub>
 
-I lead **Design Intelligence** and **Accessibility** at **Netflix**, encoding institutional craft, inclusive standards, and product context as the authoritative foundation scaling across teams, tools, and agents.
+I lead **Design Intelligence** at **Netflix**, encoding multi-disciplnary craft, inclusive creative standards, and product context as the authoritative foundation scaling across teams, tools, and agents.
 
-Over the past 15+ years, I've built at the intersection of brand thrill, product simplicity, and systems architecture: leading Netflix's **Hawkins** Consumer design systems and standards teams, pioneering code-as-source-of-truth token infrastructure, and helping catalyze **Encore** at **Spotify** after earlier work at **Square**, **Amplify**, and **Barbarian**.
+Over the past 15+ years, I've built at the intersection of brand, product, and systems architecture: leading Netflix's **Hawkins** Consumer design systems and standards teams, pioneering code-as-source-of-truth token infrastructure, and helping transform **Spotify's** approach to systems through **Encore** after earlier work at **Square**, **Amplify**, and **Barbarian**.
 
 > *"Systems stabilize the craft. Platforms accelerate the magic, giving teams the shared foundation they need to move fast and build things with real heart."*
 
@@ -40,19 +39,6 @@ Over the past 15+ years, I've built at the intersection of brand thrill, product
     </td>
   </tr>
 </table>
-
-<details>
-<summary><sub><samp>VIEW AUTOMATED BUILD &amp; CI GUARDRAILS ↘</samp></sub></summary>
-<br>
-
-Every build in [`joshmateo/portfolio`](https://github.com/joshmateo/portfolio) runs a zero-dependency Node compiler (`build.mjs`) that fails CI on:
-
-- **Token Discipline:** Rejects unresolved `{primitive}` references or raw hex/`rgb()` literals in stylesheets.
-- **WCAG 2.2 AA Contrast:** Computes relative luminance across both `ink` and `paper` themes (`>= 4.5:1` text, `>= 3.0:1` focus rings).
-- **Editorial & Content Integrity:** Locks syndicated essays via `SHA-256` verbatim hashes, enforces zero CLS media dimensions, and rejects em-dashes in site copy.
-- **Agent Readability:** Compiles [`llms.txt`](https://joshmateo.com/llms.txt) and [`llms-full.txt`](https://joshmateo.com/llms-full.txt) alongside page-specific Schema.org metadata.
-
-</details>
 
 ---
 
