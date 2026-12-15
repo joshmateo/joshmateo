@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-labelledby="title desc">
+  <title id="title">Josh Mateo · Product Design Leader at Netflix</title>
+  <desc id="desc">Crafting the architecture behind the craft, encoding taste into how teams scale their best work. Senior Manager, Product Design leading Design Intelligence at Netflix. Built Hawkins at Netflix and Encore at Spotify.</desc>
+
+  <style>
+    .bg { fill: #0c0d0f; }
+    .band-bg { fill: #111317; }
+    .frame-border { fill: none; stroke: #f5f3ee; stroke-opacity: 0.14; stroke-width: 1; }
+    .hairline { stroke: #f5f3ee; stroke-opacity: 0.12; stroke-width: 1; }
+    .draft-line { stroke: #f5f3ee; stroke-opacity: 0.09; stroke-width: 1; stroke-dasharray: 2 4; }
+
+    .eyebrow {
+      font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      fill: #83858e;
+    }
+    .headline {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 28.5px;
+      font-weight: 400;
+      letter-spacing: -0.022em;
+      fill: #f5f3ee;
+    }
+    .serif-em {
+      font-family: 'IBM Plex Serif', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 30px;
+      letter-spacing: -0.015em;
+      fill: #ffffff;
+    }
+
+    .meta-label {
+      font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.11em;
+      fill: #83858e;
+    }
+    .meta-value {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      fill: #f5f3ee;
+    }
+    .meta-sub {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      fill: #b6b7bc;
+    }
+
+    /* Geometric sculpture choreography */
+    .g-outer {
+      fill: none;
+      stroke: #f5f3ee;
+      stroke-opacity: 0.24;
+      stroke-width: 1.25;
+      animation: spinNeg 24s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+    .g-mid {
+      fill: none;
+      stroke: #ec3e51;
+      stroke-opacity: 0.85;
+      stroke-width: 1.4;
+      animation: spinPos 18s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+    .g-inner {
+      fill: #ec3e51;
+      fill-opacity: 0.14;
+      stroke: #ec3e51;
+      stroke-opacity: 0.92;
+      stroke-width: 1.4;
+      animation: pulseBox 9s ease-in-out infinite;
+    }
+    .g-dot {
+      fill: #ec3e51;
+      animation: pulseDot 4.5s ease-in-out infinite;
+    }
+    .status-dot {
+      fill: #ec3e51;
+      animation: pulseDot 4.5s ease-in-out infinite;
+    }
+
+    @keyframes spinPos {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(45deg); }
+    }
+    @keyframes spinNeg {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-30deg); }
+    }
+    @keyframes pulseBox {
+      0%, 100% { transform: scale(1) rotate(0deg); fill-opacity: 0.12; }
+      50% { transform: scale(1.14) rotate(45deg); fill-opacity: 0.24; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .g-outer, .g-mid, .g-inner, .g-dot, .status-dot {
+        animation: none;
+      }
+      .g-mid { transform: rotate(45deg); }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="303" rx="6" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base surfaces -->
+    <rect class="bg" x="0" y="0" width="880" height="304" />
+    <rect class="band-bg" x="0" y="218" width="880" height="86" />
+
+    <!-- Swiss grid axis & drafting crosshairs behind sculpture (locked to x=660 bay axis) -->
+    <line class="hairline" x1="660" y1="0" x2="660" y2="218" stroke-dasharray="2 4" />
+    <line class="draft-line" x1="770" y1="50" x2="770" y2="194" />
+    <line class="draft-line" x1="698" y1="122" x2="842" y2="122" />
+
+    <!-- Top eyebrow row -->
+    <circle class="status-dot" cx="31" cy="34" r="3" />
+    <text class="eyebrow" x="42" y="38">JOSH MATEO  ·  DESIGN INTELLIGENCE &amp; SYSTEMS</text>
+    <text class="eyebrow" x="636" y="38" text-anchor="end">SEATTLE, WA</text>
+    <text class="eyebrow" x="770" y="38" text-anchor="middle">FIG. 01</text>
+
+    <!-- Editorial Broadsheet Headline -->
+    <text class="headline" x="28" y="95">Crafting the <tspan class="serif-em">architecture</tspan> behind</text>
+    <text class="headline" x="28" y="134">the craft, encoding <tspan class="serif-em">taste</tspan> into how</text>
+    <text class="headline" x="28" y="173">teams scale their best work.</text>
+
+    <!-- Animated Wireframe Sculpture (centered in 4th bay at 770, 122) -->
+    <g transform="translate(770, 122)">
+      <circle fill="none" stroke="#f5f3ee" stroke-opacity="0.08" stroke-width="1" r="62" />
+      <g class="g-outer">
+        <rect x="-40" y="-40" width="80" height="80" />
+      </g>
+      <g class="g-mid">
+        <rect x="-26" y="-26" width="52" height="52" />
+      </g>
+      <g class="g-inner">
+        <rect x="-12" y="-12" width="24" height="24" />
+      </g>
+      <circle class="g-dot" cx="0" cy="0" r="3.5" />
+    </g>
+
+    <!-- Bottom Metadata Band Hairlines -->
+    <line class="hairline" x1="0" y1="218" x2="880" y2="218" />
+    <line class="hairline" x1="220" y1="218" x2="220" y2="304" />
+    <line class="hairline" x1="440" y1="218" x2="440" y2="304" />
+    <line class="hairline" x1="660" y1="218" x2="660" y2="304" />
+
+    <!-- Cell 1: Current Role -->
+    <text class="meta-label" x="28" y="242">CURRENT ROLE</text>
+    <text class="meta-value" x="28" y="263">Netflix</text>
+    <text class="meta-sub" x="28" y="281">Sr. Manager, Product Design</text>
+
+    <!-- Cell 2: Systems Built -->
+    <text class="meta-label" x="248" y="242">SYSTEMS BUILT</text>
+    <text class="meta-value" x="248" y="263">Hawkins &amp; Encore</text>
+    <text class="meta-sub" x="248" y="281">Netflix &amp; Spotify</text>
+
+    <!-- Cell 3: Platform Scope -->
+    <text class="meta-label" x="468" y="242">PLATFORM SCOPE</text>
+    <text class="meta-value" x="468" y="263">5 Surfaces + Agents</text>
+    <text class="meta-sub" x="468" y="281">TV · iOS · Android · Web · Email</text>
+
+    <!-- Cell 4: Current Focus -->
+    <text class="meta-label" x="688" y="242">CURRENT FOCUS</text>
+    <text class="meta-value" x="688" y="263">Design Intelligence</text>
+    <text class="meta-sub" x="688" y="281">Craft, standards &amp; context</text>
+  </g>
+
+  <!-- Crisp 1px outer card border -->
+  <rect class="frame-border" x="0.5" y="0.5" width="879" height="303" rx="6" />
+</svg>
