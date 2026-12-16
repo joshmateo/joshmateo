@@ -52,7 +52,7 @@ Over the past 15+ years, I've built at the intersection of brand, product, and s
       <sub>Reframing design systems beyond routine upkeep around craft, leverage, and evolution.</sub>
     </td>
     <td width="50%" valign="top">
-      <sub><samp>2021 · ESSAY</samp></sub><br>
+      <sub><samp>2021 · ARTICLE</samp></sub><br>
       <a href="https://joshmateo.com/writing/blending-brand-and-product.html"><strong>Blending Brand and Product ↗</strong></a><br>
       <sub>Uniting brand identity and product craft through shared intent and code.</sub>
     </td>
